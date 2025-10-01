@@ -1,0 +1,5 @@
+{
+  "name": "BranchSync - Real-Time Activity Monitor",
+  "description": "A multi-branch real-time activities monitoring system with activity log, payroll management, and role-based access control for admins, staff, and clients.",
+  "requestFramePermissions": []
+}
